@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Galletas Papitas</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        body{
+            background:#fff8e7;
+            color:#5a3b1f;
+            text-align:center;
+        }
+
+        /* ENCABEZADO */
+
+        .top{
+            background:#d62828;
+            color:white;
+            padding:25px;
+        }
+
+        .top h1{
+            font-size:40px;
+            margin-bottom:10px;
+        }
+
+        /* PRESENTACIÓN */
+
+        .presentacion{
+            padding:40px 20px;
+        }
+
+        .presentacion img{
+            width:350px;
+            max-width:90%;
+            border-radius:20px;
+        }
+
+        .presentacion h2{
+            color:#d62828;
+            margin-top:20px;
+            margin-bottom:15px;
+        }
+
+        .presentacion p{
+            margin-bottom:15px;
+            line-height:1.6;
+        }
+
+        /* MENÚ */
+
+        .menu{
+            width:90%;
+            margin:auto;
+            padding:40px 0;
+
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:25px;
+        }
+
+        .card{
+            background:white;
+            border-radius:20px;
+            overflow:hidden;
+            box-shadow:0 4px 10px rgba(0,0,0,0.1);
+            transition:0.3s;
+        }
+
+        .card:hover{
+            transform:scale(1.03);
+        }
+
+        .card img{
+            width:100%;
+            height:220px;
+            object-fit:cover;
+        }
+
+        .info{
+            padding:20px;
+        }
+
+        .info h2{
+            color:#b45309;
+            margin-bottom:10px;
+        }
+
+        /* FOOTER */
+
+        footer{
+            background:#5a3b1f;
+            color:white;
+            padding:30px;
+            margin-top:30px;
+        }
+
+        .btn{
+            display:inline-block;
+            margin-top:15px;
+            background:#25D366;
+            color:white;
+            padding:15px 25px;
+            text-decoration:none;
+            border-radius:10px;
+            font-size:18px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+
+    <header class="top">
+        <h1>🍟 Galletas en forma de papas 🍪</h1>
+        <p>¡Crujientes, divertidas y deliciosas!</p>
+    </header>
+
+    <!-- PRESENTACIÓN -->
+
+    <section class="presentacion">
+
+        <img src="imagen 4.jpg" alt="Galletas Papitas">
+
+        <h2>Las favoritas de todos</h2>
+
+        <p>
+            Nuestras galletas en forma de papitas son perfectas para fiestas,
+            regalos y antojos especiales.
+        </p>
+
+        <h3>✨ Sabores disponibles ✨</h3>
+
+        <p>
+            • Café y avena <br>
+            • Plátano <br>
+            • Naranja
+        </p>
+
+    </section>
+
+    <!-- MENÚ -->
+
+    <section class="menu">
+
+        <div class="card">
+            <img src="imagen1.jpg" alt="Galleta de naranja">
+
+            <div class="info">
+                <h2>Galleta de naranja</h2>
+                <p>Personalizadas para cualquier ocasión.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="imagen2.jpg" alt="Galleta de plátano">
+
+            <div class="info">
+                <h2>Galleta de plátano</h2>
+                <p>Decoradas artesanalmente.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="imagen3.jpg" alt="Galleta de avena">
+
+            <div class="info">
+                <h2>Galleta de avena y chocolate</h2>
+                <p>Galletas recién hechas y deliciosas.</p>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h3>📍 Haz tu pedido</h3>
+
+        <a class="btn"
+           href="https://wa.me/529971799125">
+           Pedir por WhatsApp
+        </a>
+
+    </footer>
+
+</body>
+</html>
